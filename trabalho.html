@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rotinas Trabalhistas - Jade Beauty</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>📘 Rotinas Trabalhistas na Empresa Jade Beauty</h1>
+        <p>Cadastro de Clientes e Fornecedores | Férias | FGTS</p>
+    </header>
+
+    <main>
+        <!-- Cadastro -->
+        <section class="card">
+            <h2>1️⃣ Cadastro de Clientes e Fornecedores</h2>
+            <p><strong>Conceito:</strong> Rotina para manter registros organizados de clientes e fornecedores.</p>
+            <h3>Informações necessárias:</h3>
+            <ul>
+                <li>Clientes: Nome, CPF/CNPJ, Endereço, Telefone/E-mail, Histórico de compras</li>
+                <li>Fornecedores: Nome, CNPJ, Inscrição Estadual, Endereço, Contato, Produtos fornecidos, Condições de pagamento</li>
+            </ul>
+
+            <div class="exemplo">
+                <h3>💡 Exemplo Jade Beauty</h3>
+                <p><strong>Cliente:</strong> Maria de Souza | CPF: 123.456.789-00 | Goiânia-GO | Produto: Kit Jade Glow | Valor: R$ 249,90</p>
+                <p><strong>Fornecedor:</strong> Biocor Essências Naturais Ltda. | CNPJ: 98.765.432/0001-99 | Produto: Essência floral para batons | Valor: R$ 3.500,00 | Pagamento: 30 dias boleto</p>
+            </div>
+
+            <button onclick="atividadeCadastro()">🎯 Atividade: Criar Cadastros</button>
+        </section>
+
+        <!-- Férias -->
+        <section class="card">
+            <h2>2️⃣ Férias</h2>
+            <p><strong>Conceito:</strong> Direito garantido pela CLT: 30 dias de descanso remunerado + 1/3 do salário após 12 meses de trabalho.</p>
+            <h3>Regras básicas:</h3>
+            <ul>
+                <li>Concedidas até 12 meses após o período aquisitivo.</li>
+                <li>Pagamento até 2 dias antes do início.</li>
+                <li>Podem ser divididas em até 3 períodos.</li>
+            </ul>
+
+            <div class="exemplo">
+                <h3>💡 Exemplo Jade Beauty</h3>
+                <p>Funcionária: Ana Paula | Salário: R$ 1.800,00 | Férias + 1/3: R$ 2.400,00</p>
+            </div>
+
+            <button onclick="atividadeFerias()">🎯 Atividade: Calcular Férias</button>
+        </section>
+
+        <!-- FGTS -->
+        <section class="card">
+            <h2>3️⃣ FGTS</h2>
+            <p><strong>Conceito:</strong> Fundo de proteção ao trabalhador, com depósitos mensais de 8% do salário bruto.</p>
+            <h3>Detalhes importantes:</h3>
+            <ul>
+                <li>Obrigatório para todos com carteira assinada.</li>
+                <li>Demissão sem justa causa: saque + multa de 40%.</li>
+                <li>Depósito até o dia 7 de cada mês.</li>
+            </ul>
+
+            <div class="exemplo">
+                <h3>💡 Exemplo Jade Beauty</h3>
+                <p>Funcionário: Pedro Henrique | Salário: R$ 2.500,00 | FGTS mensal: R$ 200,00 | Total com multa: R$ 5.600,00</p>
+            </div>
+
+            <button onclick="atividadeFGTS()">🎯 Atividade: Calcular FGTS</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>📍 Treinamento interno - Jade Beauty</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
